@@ -8,4 +8,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Settings/Scenes/2D URP Scene Template.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/FirstScene.unity
+    guid: 5327426e894e4a24faf4a32070d8f40a
+  - enabled: 1
+    path: Assets/Scenes/NewScene.unity
+    guid: 5e4077980f9251542863fef7a9d6a2b1
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
